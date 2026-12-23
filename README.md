@@ -10,4 +10,8 @@ Spor salonunda F3P model uçak uçurduğun, tarayıcıda çalışan 3D oyun. On 
 - **← / →:** yana yat, roll
 - **E:** snap roll, **C:** kamera, **Esc:** duraklat
 
-Telefonda ekrandaki iki çubukla uçulur. Puanlar oyuna göredir, resmî F3P puanı değildir.
+Telefonda ekrandaki iki çubukla uçulur.
+
+**Kumanda:** Xbox kumandası takınca çalışır. FlySky FS-i6X ve öteki RC kumandalar USB ile takılır, menüdeki **Kumanda** ekranında bir kez tanıtılır.
+
+ Puanlar oyuna göredir, resmî F3P puanı değildir.
