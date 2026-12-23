@@ -14,4 +14,6 @@ Telefonda ekrandaki iki çubukla uçulur.
 
 **Kumanda:** Xbox kumandası takınca çalışır. FlySky FS-i6X ve öteki RC kumandalar USB ile takılır, menüdeki **Kumanda** ekranında bir kez tanıtılır.
 
- Puanlar oyuna göredir, resmî F3P puanı değildir.
+ Programı adınla uçarsan en iyi puanın ortak sıralamaya girer.
+
+Puanlar oyuna göredir, resmî F3P puanı değildir.
