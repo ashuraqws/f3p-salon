@@ -1,0 +1,13 @@
+# F3P Salon
+
+**Oyna: https://ashuraqws.github.io/f3p-salon/**
+
+Spor salonunda F3P model uçak uçurduğun, tarayıcıda çalışan 3D oyun. On manevra, 100 puan. Three.js ile yapıldı.
+
+- **W / S:** hızlan / yavaşla ve in
+- **A / D:** dön
+- **↓ / ↑:** burun yukarı / aşağı
+- **← / →:** yana yat, roll
+- **E:** snap roll, **C:** kamera, **Esc:** duraklat
+
+Telefonda ekrandaki iki çubukla uçulur. Puanlar oyuna göredir, resmî F3P puanı değildir.
