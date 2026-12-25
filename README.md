@@ -19,7 +19,7 @@ Telefonda ekrandaki iki çubukla uçulur.
 - **Harita:** gündüz salonu, gece gösterisi, hangar, neon.
 - **Gerçekçilik:** düşük, orta, yüksek. Puanlar yalnız orta seviyede sıralamaya girer.
 
-**Kumanda:** Xbox kumandası takınca çalışır. FlySky FS-i6X ve öteki RC kumandalar USB ile takılır, menüdeki **Kumanda** ekranında bir kez tanıtılır.
+**Kumanda:** Xbox kumandası takınca çalışır. FlySky FS-i6X ve öteki RC kumandalar USB ile takılır, **Ayarlar > Kumanda** ekranında bir kez tanıtılır.
 
  Programı adınla uçarsan en iyi puanın ortak sıralamaya girer.
 
