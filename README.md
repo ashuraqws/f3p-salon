@@ -16,7 +16,7 @@ Telefonda ekrandaki iki çubukla uçulur.
 
 - **Antrenman:** tek manevra seç, doğru çizgiyle kendi izini karşılaştır.
 - **Halka parkuru:** süreye karşı, en iyi turunun hayaletiyle yarış.
-- **Harita:** gündüz salonu, gece gösterisi, hangar, neon.
+- **Harita:** gündüz salonu, gece gösterisi, hangar, neon, stadyum, havalimanı. Son ikisi açık hava; serbest uçuşta Boşluk turbo.
 - **Gerçekçilik:** düşük, orta, yüksek. Puanlar yalnız orta seviyede sıralamaya girer.
 
 **Kumanda:** Xbox kumandası takınca çalışır. FlySky FS-i6X ve öteki RC kumandalar USB ile takılır, **Ayarlar > Kumanda** ekranında bir kez tanıtılır.
