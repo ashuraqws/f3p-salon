@@ -1,0 +1,15 @@
+name: deneme
+on:
+  push:
+    branches: [deneme]
+permissions: {}
+jobs:
+  merhaba:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 2
+    steps:
+      - run: echo merhaba
